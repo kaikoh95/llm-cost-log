@@ -2,8 +2,19 @@
   "name": "llm-cost-log",
   "version": "0.1.0",
   "description": "OpenAI-compatible proxy that logs token usage and generates cost reports",
-  "bin": { "llm-cost-log": "./src/index.js" },
+  "bin": {
+    "llm-cost-log": "./src/index.js"
+  },
   "type": "module",
-  "keywords": ["llm", "cost", "tokens", "proxy", "openai"],
-  "license": "MIT"
+  "keywords": [
+    "llm",
+    "cost",
+    "tokens",
+    "proxy",
+    "openai"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/index.test.js"
+  }
 }
